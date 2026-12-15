@@ -11,6 +11,9 @@ const app = express();
 app.use(express.json());
 
 // Routes
+app.get('/', (req, res) => {
+  res.status(200).json({ message: 'E-Commerce Product & Order Management REST API is running' });
+});
 app.use('/api/products', productRoutes);
 app.use('/api/cart', cartRoutes);
 app.use('/api/orders', orderRoutes);
